@@ -1,0 +1,143 @@
+/* ---------- atencion_veterinaria (30 registros) ---------- */
+SET IDENTITY_INSERT atencion_veterinaria ON;
+INSERT INTO atencion_veterinaria (id_atencion, id_animal, id_clinica, id_veterinario, fecha_atencion, motivo_atencion, peso_kg, id_documento_mongo) VALUES
+    (1, 1, 1, 1, '2024-03-10', N'Vacunación anual', 4.9, '77b000000000000000000001'),
+    (2, 2, 2, 2, '2024-03-19', N'Desparasitación', 5.8, '77b000000000000000000002'),
+    (3, 3, 3, 3, '2024-03-28', N'Esterilización', 6.7, '77b000000000000000000003'),
+    (4, 4, 4, 4, '2024-04-06', 'Herida en pata', 7.6, '77b000000000000000000004'),
+    (5, 5, 5, 5, '2024-04-15', 'Problema digestivo', 8.5, '77b000000000000000000005'),
+    (6, 6, 6, 6, '2024-04-24', N'Revisión dental', 9.4, '77b000000000000000000006'),
+    (7, 7, 7, 7, '2024-05-03', 'Dermatitis', 10.3, '77b000000000000000000007'),
+    (8, 8, 8, 8, '2024-05-12', 'Control general', 11.2, '77b000000000000000000008'),
+    (9, 9, 9, 9, '2024-05-21', N'Vacunación anual', 12.1, '77b000000000000000000009'),
+    (10, 10, 10, 10, '2024-05-30', N'Desparasitación', 13.0, '77b000000000000000000010'),
+    (11, 11, 11, 11, '2024-06-08', N'Esterilización', 13.9, '77b000000000000000000011'),
+    (12, 12, 12, 12, '2024-06-17', 'Herida en pata', 14.8, '77b000000000000000000012'),
+    (13, 13, 13, 13, '2024-06-26', 'Problema digestivo', 15.7, '77b000000000000000000013'),
+    (14, 14, 14, 14, '2024-07-05', N'Revisión dental', 16.6, '77b000000000000000000014'),
+    (15, 15, 15, 15, '2024-07-14', 'Dermatitis', 17.5, '77b000000000000000000015'),
+    (16, 16, 16, 16, '2024-07-23', 'Control general', 18.4, '77b000000000000000000016'),
+    (17, 17, 17, 17, '2024-08-01', N'Vacunación anual', 19.3, '77b000000000000000000017'),
+    (18, 18, 18, 18, '2024-08-10', N'Desparasitación', 20.2, '77b000000000000000000018'),
+    (19, 19, 19, 19, '2024-08-19', N'Esterilización', 21.1, '77b000000000000000000019'),
+    (20, 20, 20, 20, '2024-08-28', 'Herida en pata', 22.0, '77b000000000000000000020'),
+    (21, 1, 1, 1, '2024-09-06', 'Problema digestivo', 22.9, '77b000000000000000000021'),
+    (22, 2, 2, 2, '2024-09-15', N'Revisión dental', 23.8, '77b000000000000000000022'),
+    (23, 3, 3, 3, '2024-09-24', 'Dermatitis', 24.7, '77b000000000000000000023'),
+    (24, 4, 4, 4, '2024-10-03', 'Control general', 25.6, '77b000000000000000000024'),
+    (25, 5, 5, 5, '2024-10-12', N'Vacunación anual', 26.5, '77b000000000000000000025'),
+    (26, 6, 6, 6, '2024-10-21', N'Desparasitación', 27.4, '77b000000000000000000026'),
+    (27, 7, 7, 7, '2024-10-30', N'Esterilización', 28.3, '77b000000000000000000027'),
+    (28, 8, 8, 8, '2024-11-08', 'Herida en pata', 29.2, '77b000000000000000000028'),
+    (29, 9, 9, 9, '2024-11-17', 'Problema digestivo', 30.1, '77b000000000000000000029'),
+    (30, 10, 10, 10, '2024-11-26', N'Revisión dental', 31.0, '77b000000000000000000030');
+SET IDENTITY_INSERT atencion_veterinaria OFF;
+GO
+
+/* ---------- diagnostico (30 registros) ---------- */
+SET IDENTITY_INSERT diagnostico ON;
+INSERT INTO diagnostico (id_diagnostico, id_atencion, descripcion, fecha_diagnostico, observaciones) VALUES
+    (1, 1, 'Requiere refuerzo de vacuna', '2024-03-10', N'Seguimiento según indicaciones'),
+    (2, 2, N'Parásitos intestinales', '2024-03-19', N'Seguimiento según indicaciones'),
+    (3, 3, N'Apto para esterilización', '2024-03-28', NULL),
+    (4, 4, N'Laceración leve', '2024-04-06', N'Seguimiento según indicaciones'),
+    (5, 5, 'Gastroenteritis', '2024-04-15', N'Seguimiento según indicaciones'),
+    (6, 6, 'Sarro dental', '2024-04-24', NULL),
+    (7, 7, N'Dermatitis alérgica', '2024-05-03', N'Seguimiento según indicaciones'),
+    (8, 8, 'Animal sano', '2024-05-12', N'Seguimiento según indicaciones'),
+    (9, 9, 'Requiere refuerzo de vacuna', '2024-05-21', NULL),
+    (10, 10, N'Parásitos intestinales', '2024-05-30', N'Seguimiento según indicaciones'),
+    (11, 11, N'Apto para esterilización', '2024-06-08', N'Seguimiento según indicaciones'),
+    (12, 12, N'Laceración leve', '2024-06-17', NULL),
+    (13, 13, 'Gastroenteritis', '2024-06-26', N'Seguimiento según indicaciones'),
+    (14, 14, 'Sarro dental', '2024-07-05', N'Seguimiento según indicaciones'),
+    (15, 15, N'Dermatitis alérgica', '2024-07-14', NULL),
+    (16, 16, 'Animal sano', '2024-07-23', N'Seguimiento según indicaciones'),
+    (17, 17, 'Requiere refuerzo de vacuna', '2024-08-01', N'Seguimiento según indicaciones'),
+    (18, 18, N'Parásitos intestinales', '2024-08-10', NULL),
+    (19, 19, N'Apto para esterilización', '2024-08-19', N'Seguimiento según indicaciones'),
+    (20, 20, N'Laceración leve', '2024-08-28', N'Seguimiento según indicaciones'),
+    (21, 21, 'Gastroenteritis', '2024-09-06', NULL),
+    (22, 22, 'Sarro dental', '2024-09-15', N'Seguimiento según indicaciones'),
+    (23, 23, N'Dermatitis alérgica', '2024-09-24', N'Seguimiento según indicaciones'),
+    (24, 24, 'Animal sano', '2024-10-03', NULL),
+    (25, 25, 'Requiere refuerzo de vacuna', '2024-10-12', N'Seguimiento según indicaciones'),
+    (26, 26, N'Parásitos intestinales', '2024-10-21', N'Seguimiento según indicaciones'),
+    (27, 27, N'Apto para esterilización', '2024-10-30', NULL),
+    (28, 28, N'Laceración leve', '2024-11-08', N'Seguimiento según indicaciones'),
+    (29, 29, 'Gastroenteritis', '2024-11-17', N'Seguimiento según indicaciones'),
+    (30, 30, 'Sarro dental', '2024-11-26', NULL);
+SET IDENTITY_INSERT diagnostico OFF;
+GO
+
+/* ---------- tratamiento (30 registros) ---------- */
+SET IDENTITY_INSERT tratamiento ON;
+INSERT INTO tratamiento (id_tratamiento, id_diagnostico, tipo_tratamiento, medicamento, motivo, indicaciones, fecha_inicio, fecha_fin, fecha_proximo_control) VALUES
+    (1, 1, 'VACUNA', N'Vacuna séxtuple', 'Requiere refuerzo de vacuna', 'Seguir indicaciones del veterinario', '2024-03-10', '2024-03-17', '2024-04-09'),
+    (2, 2, 'DESPARASITACION', 'Albendazol', N'Parásitos intestinales', 'Seguir indicaciones del veterinario', '2024-03-19', '2024-03-26', '2024-04-18'),
+    (3, 3, 'ESTERILIZACION', NULL, N'Apto para esterilización', 'Seguir indicaciones del veterinario', '2024-03-28', '2024-04-04', '2024-04-27'),
+    (4, 4, 'MEDICACION', 'Amoxicilina', N'Laceración leve', 'Seguir indicaciones del veterinario', '2024-04-06', '2024-04-13', '2024-05-06'),
+    (5, 5, 'MEDICACION', 'Metronidazol', 'Gastroenteritis', 'Seguir indicaciones del veterinario', '2024-04-15', '2024-04-22', '2024-05-15'),
+    (6, 6, 'OTRO', NULL, 'Sarro dental', 'Seguir indicaciones del veterinario', '2024-04-24', '2024-05-01', '2024-05-24'),
+    (7, 7, 'MEDICACION', 'Prednisolona', N'Dermatitis alérgica', 'Seguir indicaciones del veterinario', '2024-05-03', '2024-05-10', '2024-06-02'),
+    (8, 8, 'OTRO', NULL, 'Animal sano', 'Seguir indicaciones del veterinario', '2024-05-12', '2024-05-19', '2024-06-11'),
+    (9, 9, 'VACUNA', N'Vacuna séxtuple', 'Requiere refuerzo de vacuna', 'Seguir indicaciones del veterinario', '2024-05-21', '2024-05-28', '2024-06-20'),
+    (10, 10, 'DESPARASITACION', 'Albendazol', N'Parásitos intestinales', 'Seguir indicaciones del veterinario', '2024-05-30', '2024-06-06', '2024-06-29'),
+    (11, 11, 'ESTERILIZACION', NULL, N'Apto para esterilización', 'Seguir indicaciones del veterinario', '2024-06-08', '2024-06-15', '2024-07-08'),
+    (12, 12, 'MEDICACION', 'Amoxicilina', N'Laceración leve', 'Seguir indicaciones del veterinario', '2024-06-17', '2024-06-24', '2024-07-17'),
+    (13, 13, 'MEDICACION', 'Metronidazol', 'Gastroenteritis', 'Seguir indicaciones del veterinario', '2024-06-26', '2024-07-03', '2024-07-26'),
+    (14, 14, 'OTRO', NULL, 'Sarro dental', 'Seguir indicaciones del veterinario', '2024-07-05', '2024-07-12', '2024-08-04'),
+    (15, 15, 'MEDICACION', 'Prednisolona', N'Dermatitis alérgica', 'Seguir indicaciones del veterinario', '2024-07-14', '2024-07-21', '2024-08-13'),
+    (16, 16, 'OTRO', NULL, 'Animal sano', 'Seguir indicaciones del veterinario', '2024-07-23', '2024-07-30', '2024-08-22'),
+    (17, 17, 'VACUNA', N'Vacuna séxtuple', 'Requiere refuerzo de vacuna', 'Seguir indicaciones del veterinario', '2024-08-01', '2024-08-08', '2024-08-31'),
+    (18, 18, 'DESPARASITACION', 'Albendazol', N'Parásitos intestinales', 'Seguir indicaciones del veterinario', '2024-08-10', '2024-08-17', '2024-09-09'),
+    (19, 19, 'ESTERILIZACION', NULL, N'Apto para esterilización', 'Seguir indicaciones del veterinario', '2024-08-19', '2024-08-26', '2024-09-18'),
+    (20, 20, 'MEDICACION', 'Amoxicilina', N'Laceración leve', 'Seguir indicaciones del veterinario', '2024-08-28', '2024-09-04', '2024-09-27'),
+    (21, 21, 'MEDICACION', 'Metronidazol', 'Gastroenteritis', 'Seguir indicaciones del veterinario', '2024-09-06', '2024-09-13', '2024-10-06'),
+    (22, 22, 'OTRO', NULL, 'Sarro dental', 'Seguir indicaciones del veterinario', '2024-09-15', '2024-09-22', '2024-10-15'),
+    (23, 23, 'MEDICACION', 'Prednisolona', N'Dermatitis alérgica', 'Seguir indicaciones del veterinario', '2024-09-24', '2024-10-01', '2024-10-24'),
+    (24, 24, 'OTRO', NULL, 'Animal sano', 'Seguir indicaciones del veterinario', '2024-10-03', '2024-10-10', '2024-11-02'),
+    (25, 25, 'VACUNA', N'Vacuna séxtuple', 'Requiere refuerzo de vacuna', 'Seguir indicaciones del veterinario', '2024-10-12', '2024-10-19', '2024-11-11'),
+    (26, 26, 'DESPARASITACION', 'Albendazol', N'Parásitos intestinales', 'Seguir indicaciones del veterinario', '2024-10-21', '2024-10-28', '2024-11-20'),
+    (27, 27, 'ESTERILIZACION', NULL, N'Apto para esterilización', 'Seguir indicaciones del veterinario', '2024-10-30', '2024-11-06', '2024-11-29'),
+    (28, 28, 'MEDICACION', 'Amoxicilina', N'Laceración leve', 'Seguir indicaciones del veterinario', '2024-11-08', '2024-11-15', '2024-12-08'),
+    (29, 29, 'MEDICACION', 'Metronidazol', 'Gastroenteritis', 'Seguir indicaciones del veterinario', '2024-11-17', '2024-11-24', '2024-12-17'),
+    (30, 30, 'OTRO', NULL, 'Sarro dental', 'Seguir indicaciones del veterinario', '2024-11-26', '2024-12-03', '2024-12-26');
+SET IDENTITY_INSERT tratamiento OFF;
+GO
+
+/* ---------- alerta (30 registros) ---------- */
+SET IDENTITY_INSERT alerta ON;
+INSERT INTO alerta (id_alerta, id_tratamiento, id_seguimiento, id_adoptante, id_administrador, tipo_alerta, canal, mensaje, fecha_programada, fecha_envio, estado_alerta) VALUES
+    (1, 1, NULL, NULL, 1, 'VACUNACION', 'SISTEMA', 'Control programado para el animal Firulais', '2024-04-08T08:00:00', '2024-04-08T08:05:00', 'ATENDIDA'),
+    (2, 2, NULL, NULL, 2, 'CONTROL_MEDICO', 'EMAIL', 'Control programado para el animal Michi', '2024-04-17T08:00:00', '2024-04-17T08:05:00', 'ATENDIDA'),
+    (3, 3, NULL, NULL, 3, 'CONTROL_MEDICO', 'SISTEMA', 'Control programado para el animal Rocky', '2024-04-26T08:00:00', '2024-04-26T08:05:00', 'ENVIADA'),
+    (4, 4, NULL, NULL, 4, 'CONTROL_MEDICO', 'EMAIL', 'Control programado para el animal Luna', '2024-05-05T08:00:00', '2024-05-05T08:05:00', 'ATENDIDA'),
+    (5, 5, NULL, NULL, 5, 'CONTROL_MEDICO', 'SISTEMA', 'Control programado para el animal Max', '2024-05-14T08:00:00', '2024-05-14T08:05:00', 'ATENDIDA'),
+    (6, 6, NULL, NULL, 6, 'CONTROL_MEDICO', 'EMAIL', 'Control programado para el animal Nala', '2024-05-23T08:00:00', '2024-05-23T08:05:00', 'ENVIADA'),
+    (7, 7, NULL, NULL, 7, 'CONTROL_MEDICO', 'SISTEMA', 'Control programado para el animal Toby', '2024-06-01T08:00:00', '2024-06-01T08:05:00', 'ATENDIDA'),
+    (8, 8, NULL, NULL, 8, 'CONTROL_MEDICO', 'EMAIL', 'Control programado para el animal Kira', '2024-06-10T08:00:00', '2024-06-10T08:05:00', 'ATENDIDA'),
+    (9, 9, NULL, NULL, 9, 'VACUNACION', 'SISTEMA', 'Control programado para el animal Bruno', '2024-06-19T08:00:00', '2024-06-19T08:05:00', 'ENVIADA'),
+    (10, 10, NULL, NULL, 10, 'CONTROL_MEDICO', 'EMAIL', 'Control programado para el animal Mia', '2024-06-28T08:00:00', '2024-06-28T08:05:00', 'ATENDIDA'),
+    (11, 11, NULL, NULL, 11, 'CONTROL_MEDICO', 'SISTEMA', 'Control programado para el animal Coco', '2024-07-07T08:00:00', '2024-07-07T08:05:00', 'ATENDIDA'),
+    (12, 12, NULL, NULL, 12, 'CONTROL_MEDICO', 'EMAIL', 'Control programado para el animal Simba', '2024-07-16T08:00:00', '2024-07-16T08:05:00', 'ENVIADA'),
+    (13, 13, NULL, NULL, 13, 'CONTROL_MEDICO', 'SISTEMA', 'Control programado para el animal Lola', '2024-07-25T08:00:00', '2024-07-25T08:05:00', 'ATENDIDA'),
+    (14, 14, NULL, NULL, 14, 'CONTROL_MEDICO', 'EMAIL', 'Control programado para el animal Thor', '2024-08-03T08:00:00', '2024-08-03T08:05:00', 'ATENDIDA'),
+    (15, 15, NULL, NULL, 15, 'CONTROL_MEDICO', 'SISTEMA', 'Control programado para el animal Canela', '2024-08-12T08:00:00', '2024-08-12T08:05:00', 'ENVIADA'),
+    (16, NULL, 16, 16, NULL, 'SEGUIMIENTO_POST_ADOPCION', 'EMAIL', 'Recuerde completar el seguimiento de su mascota adoptada', '2025-04-01T09:00:00', '2025-04-01T09:01:00', 'ENVIADA'),
+    (17, NULL, 17, 17, NULL, 'SEGUIMIENTO_POST_ADOPCION', 'WHATSAPP', 'Recuerde completar el seguimiento de su mascota adoptada', '2025-04-04T09:00:00', '2025-04-04T09:01:00', 'ENVIADA'),
+    (18, NULL, 18, 18, NULL, 'SEGUIMIENTO_POST_ADOPCION', 'EMAIL', 'Recuerde completar el seguimiento de su mascota adoptada', '2025-04-07T09:00:00', '2025-04-07T09:01:00', 'ENVIADA'),
+    (19, NULL, 19, 19, NULL, 'SEGUIMIENTO_POST_ADOPCION', 'WHATSAPP', 'Recuerde completar el seguimiento de su mascota adoptada', '2025-04-10T09:00:00', '2025-04-10T09:01:00', 'ENVIADA'),
+    (20, NULL, 20, 20, NULL, 'SEGUIMIENTO_POST_ADOPCION', 'EMAIL', 'Recuerde completar el seguimiento de su mascota adoptada', '2025-04-13T09:00:00', '2025-04-13T09:01:00', 'ENVIADA'),
+    (21, NULL, 21, 8, NULL, 'SEGUIMIENTO_POST_ADOPCION', 'WHATSAPP', 'Recuerde completar el seguimiento de su mascota adoptada', '2025-10-30T09:00:00', '2025-10-30T09:01:00', 'ENVIADA'),
+    (22, NULL, 22, 9, NULL, 'SEGUIMIENTO_POST_ADOPCION', 'EMAIL', 'Recuerde completar el seguimiento de su mascota adoptada', '2025-10-31T09:00:00', '2025-10-31T09:01:00', 'ENVIADA'),
+    (23, NULL, 23, 10, NULL, 'SEGUIMIENTO_POST_ADOPCION', 'WHATSAPP', 'Recuerde completar el seguimiento de su mascota adoptada', '2025-11-01T09:00:00', '2025-11-01T09:01:00', 'ENVIADA'),
+    (24, NULL, 24, 11, NULL, 'SEGUIMIENTO_POST_ADOPCION', 'EMAIL', 'Recuerde completar el seguimiento de su mascota adoptada', '2025-11-02T09:00:00', '2025-11-02T09:01:00', 'ENVIADA'),
+    (25, NULL, 25, 12, NULL, 'SEGUIMIENTO_POST_ADOPCION', 'WHATSAPP', 'Recuerde completar el seguimiento de su mascota adoptada', '2025-11-03T09:00:00', '2025-11-03T09:01:00', 'ENVIADA'),
+    (26, NULL, 26, 13, NULL, 'SEGUIMIENTO_POST_ADOPCION', 'EMAIL', 'Recuerde completar el seguimiento de su mascota adoptada', '2025-11-04T09:00:00', '2025-11-04T09:01:00', 'ENVIADA'),
+    (27, NULL, 27, 14, NULL, 'SEGUIMIENTO_POST_ADOPCION', 'WHATSAPP', 'Recuerde completar el seguimiento de su mascota adoptada', '2025-11-05T09:00:00', '2025-11-05T09:01:00', 'ENVIADA'),
+    (28, NULL, 28, 15, NULL, 'SEGUIMIENTO_POST_ADOPCION', 'EMAIL', 'Recuerde completar el seguimiento de su mascota adoptada', '2025-11-06T09:00:00', NULL, 'PENDIENTE'),
+    (29, NULL, 29, 16, NULL, 'SEGUIMIENTO_POST_ADOPCION', 'WHATSAPP', 'Recuerde completar el seguimiento de su mascota adoptada', '2025-11-07T09:00:00', NULL, 'PENDIENTE'),
+    (30, NULL, 30, 17, NULL, 'SEGUIMIENTO_POST_ADOPCION', 'EMAIL', 'Recuerde completar el seguimiento de su mascota adoptada', '2025-11-08T09:00:00', NULL, 'PENDIENTE');
+SET IDENTITY_INSERT alerta OFF;
+GO
