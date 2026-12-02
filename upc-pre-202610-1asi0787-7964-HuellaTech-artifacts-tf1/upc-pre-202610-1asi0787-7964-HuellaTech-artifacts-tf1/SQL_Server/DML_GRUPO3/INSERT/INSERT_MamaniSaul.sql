@@ -1,0 +1,143 @@
+-- Tablas: gasto, reporte, reporte_gasto, bitacora_auditoria
+
+/* ---------- gasto (30 registros) ---------- */
+SET IDENTITY_INSERT gasto ON;
+INSERT INTO gasto (id_gasto, id_albergue, id_administrador_registro, id_comprobante, fecha_gasto, categoria, descripcion, monto) VALUES
+    (1, 1, 1, 16, '2025-02-15', 'MEDICINA', 'Compra de medicina para el albergue', 103.5),
+    (2, 1, 1, 16, '2025-02-15', 'SERVICIOS', 'Compra de servicios para el albergue', 127.0),
+    (3, 2, 2, 17, '2025-03-15', 'ALQUILER', 'Compra de alquiler para el albergue', 150.5),
+    (4, 2, 2, 17, '2025-03-15', 'LIMPIEZA', 'Compra de limpieza para el albergue', 174.0),
+    (5, 3, 3, 18, '2025-04-15', 'OTROS', 'Compra de otros para el albergue', 197.5),
+    (6, 3, 3, 18, '2025-04-15', 'ALIMENTO', 'Compra de alimento para el albergue', 221.0),
+    (7, 4, 4, 19, '2025-05-15', 'MEDICINA', 'Compra de medicina para el albergue', 244.5),
+    (8, 4, 4, 19, '2025-05-15', 'SERVICIOS', 'Compra de servicios para el albergue', 268.0),
+    (9, 5, 5, 20, '2025-06-15', 'ALQUILER', 'Compra de alquiler para el albergue', 291.5),
+    (10, 5, 5, 20, '2025-06-15', 'LIMPIEZA', 'Compra de limpieza para el albergue', 315.0),
+    (11, 6, 6, 21, '2025-07-15', 'OTROS', 'Compra de otros para el albergue', 338.5),
+    (12, 6, 6, 21, '2025-07-15', 'ALIMENTO', 'Compra de alimento para el albergue', 362.0),
+    (13, 7, 7, 22, '2025-08-15', 'MEDICINA', 'Compra de medicina para el albergue', 385.5),
+    (14, 7, 7, 22, '2025-08-15', 'SERVICIOS', 'Compra de servicios para el albergue', 409.0),
+    (15, 8, 8, 23, '2025-09-15', 'ALQUILER', 'Compra de alquiler para el albergue', 432.5),
+    (16, 8, 8, 23, '2025-09-15', 'LIMPIEZA', 'Compra de limpieza para el albergue', 456.0),
+    (17, 9, 9, 24, '2025-10-15', 'OTROS', 'Compra de otros para el albergue', 479.5),
+    (18, 9, 9, 24, '2025-10-15', 'ALIMENTO', 'Compra de alimento para el albergue', 503.0),
+    (19, 10, 10, 25, '2025-11-15', 'MEDICINA', 'Compra de medicina para el albergue', 526.5),
+    (20, 10, 10, 25, '2025-11-15', 'SERVICIOS', 'Compra de servicios para el albergue', 550.0),
+    (21, 11, 11, 26, '2025-12-15', 'ALQUILER', 'Compra de alquiler para el albergue', 573.5),
+    (22, 11, 11, 26, '2025-12-15', 'LIMPIEZA', 'Compra de limpieza para el albergue', 597.0),
+    (23, 12, 12, 27, '2025-01-15', 'OTROS', 'Compra de otros para el albergue', 620.5),
+    (24, 12, 12, 27, '2025-01-15', 'ALIMENTO', 'Compra de alimento para el albergue', 644.0),
+    (25, 13, 13, 28, '2025-02-15', 'MEDICINA', 'Compra de medicina para el albergue', 667.5),
+    (26, 13, 13, 28, '2025-02-15', 'SERVICIOS', 'Compra de servicios para el albergue', 691.0),
+    (27, 14, 14, 29, '2025-03-15', 'ALQUILER', 'Compra de alquiler para el albergue', 714.5),
+    (28, 14, 14, 29, '2025-03-15', 'LIMPIEZA', 'Compra de limpieza para el albergue', 738.0),
+    (29, 15, 15, 30, '2025-04-15', 'OTROS', 'Compra de otros para el albergue', 761.5),
+    (30, 15, 15, 30, '2025-04-15', 'ALIMENTO', 'Compra de alimento para el albergue', 785.0);
+SET IDENTITY_INSERT gasto OFF;
+GO
+
+/* ---------- reporte (30 registros) ---------- */
+SET IDENTITY_INSERT reporte ON;
+INSERT INTO reporte (id_reporte, id_albergue, id_donante, fecha_reporte, periodo_inicio, periodo_fin, observacion) VALUES
+    (1, 1, NULL, '2025-12-02T09:00:00', '2025-01-01', '2025-01-31', 'Reporte general de transparencia'),
+    (2, 1, NULL, '2025-12-03T09:00:00', '2025-02-01', '2025-02-28', 'Reporte general de transparencia'),
+    (3, 2, 3, '2025-12-04T09:00:00', '2025-03-01', '2025-03-31', 'Reporte personalizado para donante'),
+    (4, 2, NULL, '2025-12-05T09:00:00', '2025-04-01', '2025-04-30', 'Reporte general de transparencia'),
+    (5, 3, NULL, '2025-12-06T09:00:00', '2025-05-01', '2025-05-31', 'Reporte general de transparencia'),
+    (6, 3, 6, '2025-12-07T09:00:00', '2025-06-01', '2025-06-30', 'Reporte personalizado para donante'),
+    (7, 4, NULL, '2025-12-08T09:00:00', '2025-07-01', '2025-07-31', 'Reporte general de transparencia'),
+    (8, 4, NULL, '2025-12-09T09:00:00', '2025-08-01', '2025-08-31', 'Reporte general de transparencia'),
+    (9, 5, 9, '2025-12-10T09:00:00', '2025-09-01', '2025-09-30', 'Reporte personalizado para donante'),
+    (10, 5, NULL, '2025-12-11T09:00:00', '2025-10-01', '2025-10-31', 'Reporte general de transparencia'),
+    (11, 6, NULL, '2025-12-12T09:00:00', '2025-11-01', '2025-11-30', 'Reporte general de transparencia'),
+    (12, 6, 12, '2025-12-13T09:00:00', '2025-12-01', '2025-12-31', 'Reporte personalizado para donante'),
+    (13, 7, NULL, '2025-12-14T09:00:00', '2025-01-01', '2025-01-31', 'Reporte general de transparencia'),
+    (14, 7, NULL, '2025-12-15T09:00:00', '2025-02-01', '2025-02-28', 'Reporte general de transparencia'),
+    (15, 8, 15, '2025-12-16T09:00:00', '2025-03-01', '2025-03-31', 'Reporte personalizado para donante'),
+    (16, 8, NULL, '2025-12-17T09:00:00', '2025-04-01', '2025-04-30', 'Reporte general de transparencia'),
+    (17, 9, NULL, '2025-12-18T09:00:00', '2025-05-01', '2025-05-31', 'Reporte general de transparencia'),
+    (18, 9, 18, '2025-12-19T09:00:00', '2025-06-01', '2025-06-30', 'Reporte personalizado para donante'),
+    (19, 10, NULL, '2025-12-20T09:00:00', '2025-07-01', '2025-07-31', 'Reporte general de transparencia'),
+    (20, 10, NULL, '2025-12-21T09:00:00', '2025-08-01', '2025-08-31', 'Reporte general de transparencia'),
+    (21, 11, 1, '2025-12-22T09:00:00', '2025-09-01', '2025-09-30', 'Reporte personalizado para donante'),
+    (22, 11, NULL, '2025-12-23T09:00:00', '2025-10-01', '2025-10-31', 'Reporte general de transparencia'),
+    (23, 12, NULL, '2025-12-24T09:00:00', '2025-11-01', '2025-11-30', 'Reporte general de transparencia'),
+    (24, 12, 4, '2025-12-25T09:00:00', '2025-12-01', '2025-12-31', 'Reporte personalizado para donante'),
+    (25, 13, NULL, '2025-12-26T09:00:00', '2025-01-01', '2025-01-31', 'Reporte general de transparencia'),
+    (26, 13, NULL, '2025-12-27T09:00:00', '2025-02-01', '2025-02-28', 'Reporte general de transparencia'),
+    (27, 14, 7, '2025-12-28T09:00:00', '2025-03-01', '2025-03-31', 'Reporte personalizado para donante'),
+    (28, 14, NULL, '2025-12-01T09:00:00', '2025-04-01', '2025-04-30', 'Reporte general de transparencia'),
+    (29, 15, NULL, '2025-12-02T09:00:00', '2025-05-01', '2025-05-31', 'Reporte general de transparencia'),
+    (30, 15, 10, '2025-12-03T09:00:00', '2025-06-01', '2025-06-30', 'Reporte personalizado para donante');
+SET IDENTITY_INSERT reporte OFF;
+GO
+
+/* ---------- reporte_gasto (30 registros) ---------- */
+INSERT INTO reporte_gasto (id_reporte, id_gasto) VALUES
+    (1, 1),
+    (2, 2),
+    (3, 3),
+    (4, 4),
+    (5, 5),
+    (6, 6),
+    (7, 7),
+    (8, 8),
+    (9, 9),
+    (10, 10),
+    (11, 11),
+    (12, 12),
+    (13, 13),
+    (14, 14),
+    (15, 15),
+    (16, 16),
+    (17, 17),
+    (18, 18),
+    (19, 19),
+    (20, 20),
+    (21, 21),
+    (22, 22),
+    (23, 23),
+    (24, 24),
+    (25, 25),
+    (26, 26),
+    (27, 27),
+    (28, 28),
+    (29, 29),
+    (30, 30);
+GO
+
+/* ---------- bitacora_auditoria (30 registros) ---------- */
+SET IDENTITY_INSERT bitacora_auditoria ON;
+INSERT INTO bitacora_auditoria (id_auditoria, id_administrador, tabla_afectada, id_registro_modificado, accion, fecha_hora, detalle_cambio) VALUES
+    (1, 1, 'adopcion', 1, 'INSERT', '2025-02-02T09:01:00', 'Registro creado en adopcion'),
+    (2, 2, 'donacion', 2, 'INSERT', '2025-03-03T10:02:00', 'Registro creado en donacion'),
+    (3, 3, 'gasto', 3, 'INSERT', '2025-04-04T11:03:00', 'Registro creado en gasto'),
+    (4, 4, 'solicitud_adopcion', 4, 'UPDATE', '2025-05-05T12:04:00', 'Registro actualizado en solicitud_adopcion'),
+    (5, 5, 'animal', 5, 'INSERT', '2025-06-06T13:05:00', 'Registro creado en animal'),
+    (6, 6, 'adopcion', 6, 'INSERT', '2025-07-07T14:06:00', 'Registro creado en adopcion'),
+    (7, 7, 'donacion', 7, 'INSERT', '2025-08-08T15:07:00', 'Registro creado en donacion'),
+    (8, 8, 'gasto', 8, 'UPDATE', '2025-09-09T16:08:00', 'Registro actualizado en gasto'),
+    (9, 9, 'solicitud_adopcion', 9, 'INSERT', '2025-10-10T17:09:00', 'Registro creado en solicitud_adopcion'),
+    (10, 10, 'animal', 10, 'INSERT', '2025-11-11T08:10:00', 'Registro creado en animal'),
+    (11, 11, 'adopcion', 11, 'INSERT', '2025-12-12T09:11:00', 'Registro creado en adopcion'),
+    (12, 12, 'donacion', 12, 'UPDATE', '2025-01-13T10:12:00', 'Registro actualizado en donacion'),
+    (13, 13, 'gasto', 13, 'INSERT', '2025-02-14T11:13:00', 'Registro creado en gasto'),
+    (14, 14, 'solicitud_adopcion', 14, 'INSERT', '2025-03-15T12:14:00', 'Registro creado en solicitud_adopcion'),
+    (15, 15, 'animal', 15, 'INSERT', '2025-04-16T13:15:00', 'Registro creado en animal'),
+    (16, 16, 'adopcion', 16, 'UPDATE', '2025-05-17T14:16:00', 'Registro actualizado en adopcion'),
+    (17, 17, 'donacion', 17, 'INSERT', '2025-06-18T15:17:00', 'Registro creado en donacion'),
+    (18, 18, 'gasto', 18, 'INSERT', '2025-07-19T16:18:00', 'Registro creado en gasto'),
+    (19, 19, 'solicitud_adopcion', 19, 'INSERT', '2025-08-20T17:19:00', 'Registro creado en solicitud_adopcion'),
+    (20, 20, 'animal', 20, 'UPDATE', '2025-09-21T08:20:00', 'Registro actualizado en animal'),
+    (21, 1, 'adopcion', 1, 'INSERT', '2025-10-22T09:21:00', 'Registro creado en adopcion'),
+    (22, 2, 'donacion', 2, 'INSERT', '2025-11-23T10:22:00', 'Registro creado en donacion'),
+    (23, 3, 'gasto', 3, 'INSERT', '2025-12-24T11:23:00', 'Registro creado en gasto'),
+    (24, 4, 'solicitud_adopcion', 4, 'UPDATE', '2025-01-25T12:24:00', 'Registro actualizado en solicitud_adopcion'),
+    (25, 5, 'animal', 5, 'INSERT', '2025-02-26T13:25:00', 'Registro creado en animal'),
+    (26, 6, 'adopcion', 6, 'INSERT', '2025-03-27T14:26:00', 'Registro creado en adopcion'),
+    (27, 7, 'donacion', 7, 'INSERT', '2025-04-28T15:27:00', 'Registro creado en donacion'),
+    (28, 8, 'gasto', 8, 'UPDATE', '2025-05-01T16:28:00', 'Registro actualizado en gasto'),
+    (29, 9, 'solicitud_adopcion', 9, 'INSERT', '2025-06-02T17:29:00', 'Registro creado en solicitud_adopcion'),
+    (30, 10, 'animal', 10, 'INSERT', '2025-07-03T08:30:00', 'Registro creado en animal');
+SET IDENTITY_INSERT bitacora_auditoria OFF;
+GO
